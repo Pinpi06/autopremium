@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <base target="_self">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoPremium - Concesionaria de Autos</title>
+  <meta name="description" content="Encuentra el auto de tus sueños en AutoPremium. Las mejores marcas y modelos con los precios más competitivos del mercado.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="C:\Users\hgclm\OneDrive\Desktop\Desarrollo de Proyectos\Autopremium\Css\style.css">
+</head>
+
+<body class="min-h-screen bg-[#0d0d0d] text-white">
+  <!-- Header -->
+  <header class="bg-[#1a1a1a] shadow-md">
+    <div class="container mx-auto px-4 py-4">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center">
+          <div class="logo-img">
+            <img src="https://img.freepik.com/vector-premium/grafico-vectorial-ilustracion-logotipo-servicios-detalles-automaticos_681147-686.jpg?semt=ais_hybrid&w=740&q=80" alt="AutoPremium" class="max-w-[160px] h-auto">
+          </div>
+
+          <nav class="hidden md:flex space-x-8 ml-8">
+            <a href="index.html" class="text-gray-300 hover:text-[#e50914] font-medium transition-colors" >Inicio</a>
+            <a href="modelos.html" class="text-gray-300 hover:text-[#e50914] font-medium transition-colors">Modelos</a>
+            <a href="marcas.html" class="text-gray-300 hover:text-[#e50914] font-medium transition-colors">Marcas</a>
+            <a href="ofertas.html" class="text-gray-300 hover:text-[#e50914] font-medium transition-colors">Ofertas</a>
+            <a href="contacto.html" class="text-gray-300 hover:text-[#e50914] font-medium transition-colors">Contacto</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center space-x-4">
+          <button class="md:hidden text-gray-300">
+            <i class="fas fa-bars text-xl"></i>
+          </button>
+          <button class="hidden md:block bg-[#e50914] text-white px-4 py-2 rounded-lg font-medium hover:bg-[#b3000f] transition-colors">
+            <i class="fas fa-phone-alt mr-2"></i>Contactar
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+ <section class="relative h-[600px] overflow-hidden">
+    <video autoplay muted loop playsinline class="absolute top-0 left-0 w-full h-full object-cover z-0">
+      <source src="videoplayback.mp4" type="video/mp4">
+    </video>
+
+    <div class="absolute inset-0 bg-black bg-opacity-60 z-10"></div>
+
+    <div class="absolute inset-0 flex items-start justify-center pt-24 px-4 z-20">
+      <div class="text-white text-center max-w-2xl">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight text-[#e50914]">Encuentra el auto de tus sueños</h1>
+        <p class="text-lg md:text-xl mb-12 text-gray-200">Las mejores marcas y modelos con los precios más competitivos del mercado.</p>
+
+        <div class="flex flex-wrap justify-center gap-4 mt-10">
+          <button class="bg-[#8b0000] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#b3000f] transition-colors">
+            <a href="modelos.html">Explorar Inventario</a>
+          </button>
+          <button class="bg-white text-[#8b0000] px-6 py-3 rounded-lg font-semibold border-2 border-transparent hover:border-white hover:bg-transparent hover:text-white transition-colors">
+            <i class="fas fa-calendar-alt mr-2"></i>Agendar prueba de manejo
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Carrusel de Marcas -->
+
+<section class="carrusel-section bg-[#0d0d0d] text-white">
+  <style>
+    @keyframes scrollX {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .auto-scroll {
+      display: flex;
+      gap: 1.5rem;
+      animation: scrollX 30s linear infinite;
+    }
+
+    .scroll-wrapper:hover .auto-scroll {
+      animation-play-state: paused;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in-up {
+      animation: fadeInUp 0.6s ease-out forwards;
+    }
+
+    .carrusel-item {
+      opacity: 0;
+      min-height: 8rem;
+    }
+
+    .visible {
+      opacity: 1;
+    }
+  </style>
+
+  <div class="container mx-auto px-4 py-16 md:py-24">
+    <div class="max-w-2xl text-center mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-[#e50914]">Marcas Destacadas</h2>
+
+      <div class="scroll-wrapper overflow-x-auto">
+        <div class="auto-scroll">
+          <!-- Repetimos el bloque para efecto continuo -->
+          <div class="flex gap-6">
+            <!-- Tarjetas -->
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/BMW.svg/1024px-BMW.svg.png" alt="BMW" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://images.seeklogo.com/logo-png/1/1/audi-logo-png_seeklogo-13450.png" alt="Audi" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Mercedes-Logo.svg/567px-Mercedes-Logo.svg.png" alt="Mercedes-Benz" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://images.seeklogo.com/logo-png/17/2/toyota-logo-png_seeklogo-171947.png" alt="Toyota" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://images.seeklogo.com/logo-png/9/1/nissan-logo-png_seeklogo-99769.png" alt="Nissan" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://brandlogos.net/wp-content/uploads/2022/02/subaru-logo-brandlogos.net_.png" alt="Subaru" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://images.seeklogo.com/logo-png/5/2/ford-logo-png_seeklogo-56584.png" alt="Ford" class="h-20 max-w-[140px] object-contain">
+            </div>
+            <div class="carrusel-item fade-in-up bg-[#1a1a1a] p-6 rounded-lg shadow-md hover:shadow-lg transition-all transform hover:scale-105 hover:border-2 hover:border-[#e50914] flex items-center justify-center min-w-[160px]">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mitsubishi_motors_new_logo.svg" alt="Mitsubishi" class="h-20 max-w-[140px] object-contain">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in-up', 'visible');
+        }
+      });
+    }, {
+      threshold: 0.3
+    });
+
+    document.querySelectorAll('.carrusel-item').forEach(item => {
+      observer.observe(item);
+    });
+  </script>
+</section>
+
+    <section class="py-12 bg-[#0d0d0d] text-white">
+  <div class="container mx-auto px-4">
+    <!-- Título -->
+    <div class="text-center mb-8">
+      <h2 class="text-3xl font-bold text-[#e50914] mb-2">Autos Destacados</h2>
+    </div>
+
+    <!-- Contenedor desplazable horizontal -->
+    <div id="carScroll" class="overflow-x-auto scroll-smooth">
+      <div class="flex gap-8 w-max">
+
+        <!-- Tarjeta 1 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-new text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-red-500">Nuevo</span>
+            <img src="https://images.dealer.com/ddc/vehicles/2023/Audi/Q5%20e/SUV/perspective/front-left/2023_24.png" alt="Audi Q5 2023" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white-800 mb-2">Audi Q5 2023</h3>
+            <div class="vehicle-price mb-4 text-white font-semibold">$45,999</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-sm text-white-700">
+              <div><i class="fas fa-car mr-2"></i>SUV</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Híbrido</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>22 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>12,000 km</div>
+            </div>
+            <button class="w-full bg-#0d0d0d text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-used text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-yellow-500">Usado</span>
+            <img src="https://www.bmw.es/content/dam/bmw/common/all-models/3-series/sedan/2024/navigation/bmw-3-series-phev-lci-modelfinder.png" alt="BMW Serie 3 2021" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white-800 mb-2">BMW Serie 3 2021</h3>
+            <div class="vehicle-price mb-4 text-white font-semibold">$38,500</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-sm text-gray-700">
+              <div><i class="fas fa-car mr-2"></i>Sedán</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Gasolina</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>18 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>35,000 km</div>
+            </div>
+            <button class="w-full bg-[#0d0d0d] text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-new text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-red-500">Nuevo</span>
+            <img src="https://rk.mb-qr.com/media/thumbnails/cards/205040_000_200221_101604_SFL2052_8.png.1000x1000_q95.png" alt="Mercedes-Benz Clase C 2023" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white mb-2">Mercedes-Benz Clase C 2023</h3>
+            <div class="vehicle-price mb-4 text-white font-semibold">$52,000</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-white-700">
+              <div><i class="fas fa-car mr-2"></i>Sedán</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Híbrido</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>25 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>5,000 km</div>
+            </div>
+            <button class="w-full bg-[#0d0d0d] text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-new text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-red-500">Nuevo</span>
+            <img src="https://www.buyatoyota.com/sharpr/bat/assets/img/vehicle-info/Camry/2025/hero-image.png" alt="Toyota Camry Hybrid 2025" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white mb-2">Toyota Camry Hybrid 2025</h3>
+            <div class="vehicle-price mb-4 text-white font-semibold">$52,000</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-white-700">
+              <div><i class="fas fa-car mr-2"></i>Sedán</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Híbrido</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>25 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>5,000 km</div>
+            </div>
+            <button class="w-full bg-[#0d0d0d] text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-new text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-red-500">Nuevo</span>
+            <img src="https://cdn.jdpower.com/ChromeImageGallery/Expanded/Transparent/640/2022SUS10_640/2022SUS100017_640_01.png" alt="Subaru Crosstrek Hybrid 2022" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white-800 mb-2">Subaru Crosstrek Hybrid 2022</h3>
+            <div class="vehicle-price mb-4 text-red-600 font-semibold">$52,000</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-white-700">
+              <div><i class="fas fa-car mr-2"></i>Sedán</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Híbrido</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>25 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>5,000 km</div>
+            </div>
+            <button class="w-full bg-[#0d0d0d] text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="vehicle-card rounded-lg overflow-hidden bg-[#8b0000] shadow-md min-w-[320px]">
+          <div class="relative">
+            <span class="vehicle-badge badge-new text-white px-3 py-1 rounded-full text-sm absolute top-2 left-2 bg-red-500">Nuevo</span>
+            <img src="https://vehicle-images.dealerinspire.com/stock-images/thumbnails/large/chrome/92f90350be0fc6587e9c784b714f929c.png" alt="Nissan Sentra 2023" class="vehicle-image w-full h-48 object-cover">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-white-800 mb-2">Nissan Sentra 2023</h3>
+            <div class="vehicle-price mb-4 text-red-600 font-semibold">$52,000</div>
+            <div class="vehicle-details-grid mb-4 grid grid-cols-2 gap-2 text-white-700">
+              <div><i class="fas fa-car mr-2"></i>Sedán</div>
+              <div><i class="fas fa-gas-pump mr-2"></i>Híbrido</div>
+              <div><i class="fas fa-tachometer-alt mr-2"></i>25 km/L</div>
+              <div><i class="fas fa-road mr-2"></i>5,000 km</div>
+            </div>
+            <button class="w-full bg-[#0d0d0d] text-white py-2 rounded-lg hover:bg-black">Ver Detalles</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- JavaScript para desplazamiento horizontal -->
+<script>
+  const scrollContainer = document.getElementById('carScroll');
+
+  function scrollLeft() {
+    scrollContainer.scrollBy({ left: -400, behavior: 'smooth' });
+  }
+
+  function scrollRight() {
+    scrollContainer.scrollBy({ left: 400, behavior: 'smooth' });
+  }
+</script>
+
+
+    <footer class="bg-[#0d0d0d] text-white pt-16 pb-8">
+  <div class="container mx-auto px-4">
+    <!-- Grid principal -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
+      
+    
+
+      <!-- Navegación -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Navegación</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Inicio</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Modelos</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Marcas</a></li>
+          <li><a href="#" class="text-gray-300 hover:text-white transition-colors">Ofertas</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Contacto</h3>
+        <ul class="space-y-3 text-sm text-gray-300">
+          <li class="flex items-center">
+            <i class="fas fa-map-marker-alt mr-2 text-blue-400"></i>
+            Av. Principal 123, Ciudad
+          </li>
+          <li class="flex items-center">
+            <i class="fas fa-phone-alt mr-2 text-blue-400"></i>
+            +1 (234) 567-890
+          </li>
+          <li class="flex items-center">
+            <i class="fas fa-envelope mr-2 text-blue-400"></i>
+            info@autopremium.com
+          </li>
+        </ul>
+      </div>
+
+      <!-- Redes sociales -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Síguenos</h3>
+        <div class="flex space-x-4 text-lg">
+          <a href="#" class="text-gray-300 hover:text-white transition-colors">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-white transition-colors">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="text-gray-300 hover:text-white transition-colors">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Línea inferior -->
+    <div class="border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500">
+      © 2025 AutoPremium. Todos los derechos reservados.
+    </div>
+  </div>
+</footer>
+
+    <script src="C:\Users\hgclm\OneDrive\Desktop\Desarrollo de Proyectos\Autopremium\Js\script.js"></script>
+</body>
+</html>
